@@ -1,25 +1,25 @@
 {
   "schema": 1,
-  "checked_at": "2026-12-31T19:55:17.962Z",
+  "checked_at": "2027-01-01T07:02:50.635Z",
   "incident_open": false,
   "checks": [
     {
       "slug": "health",
       "status": "up",
       "httpCode": 200,
-      "responseTimeMs": 846
+      "responseTimeMs": 645
     },
     {
       "slug": "news",
       "status": "up",
       "httpCode": 200,
-      "responseTimeMs": 1031
+      "responseTimeMs": 718
     },
     {
       "slug": "stats",
       "status": "up",
       "httpCode": 200,
-      "responseTimeMs": 874
+      "responseTimeMs": 744
     }
   ]
 }
